@@ -1,0 +1,6 @@
+{
+  "name": "Super Admin Control Panel",
+  "description": "Centralized monochrome super admin dashboard for managing users, approvals, trials, subscriptions, activity, and real-time data connected directly to an existing Supabase project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "/",
+  "name": "Hisabnexa Admin Panel",
+  "short_name": "Hisabnexa",
+  "description": "Hisabnexa Admin Panel — ইউজার, সাবস্ক্রিপশন, ডাটা ইউসেজ ও অ্যাক্টিভিটি ম্যানেজমেন্ট ড্যাশবোর্ড।",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "prefer_related_applications": false,
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "theme_color": "#050505",
+  "background_color": "#050505",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
